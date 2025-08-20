@@ -1,0 +1,29 @@
+# One path per line. Lines starting with # are ignored.
+# You can add/remove paths later.
+
+# SSH config
+/etc/ssh/sshd_config
+/etc/ssh/sshd_config.d
+
+# Filesystem & host mapping
+/etc/fstab
+/etc/hosts
+
+# Package sources (Debian/Ubuntu/Kali family)
+/etc/apt/sources.list
+/etc/apt/sources.list.d
+
+# Privilege escalation controls
+/etc/sudoers
+/etc/sudoers.d
+
+# Services & cron
+/etc/systemd/system
+/etc/cron.d
+/etc/cron.daily
+/etc/cron.weekly
+
+# Basic account/group files
+/etc/passwd
+/etc/group
+
