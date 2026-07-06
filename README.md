@@ -1,29 +1,150 @@
-# ConfigSentinel
+# ⚙️ ConfigSentinel — Linux Configuration Integrity Monitoring Tool
 
-ConfigSentinel is a lightweight Bash tool that **tracks changes in critical system configuration files** and logs any drift. It helps Linux admins and cloud engineers maintain configuration integrity across servers.
+**ConfigSentinel** is a Bash-based Linux configuration integrity monitoring utility that detects changes to critical system configuration files and alerts administrators to configuration drift.
 
-## Features
-- Monitors key config paths (SSH, sudoers, systemd units, cron, apt sources, etc.)
-- Detects **modified**, **new**, and **missing** files vs a known-good baseline
-- Simple **baseline init/update** workflow
-- Clean, timestamped logs (+ automatic log pruning)
-- Cron-friendly (run as root for full coverage)
+Designed as a practical Linux administration and security project, ConfigSentinel helps maintain system consistency by comparing current configurations against a trusted baseline while generating detailed audit logs.
 
-## Quick Start
+---
+
+## ✨ Features
+
+- ⚙️ Monitors critical Linux configuration files
+- 🔍 Detects modified, missing, and newly created configuration files
+- 📋 Baseline initialization and update workflow
+- 📝 Timestamped audit logging
+- 🧹 Automatic log pruning
+- ⏰ Cron-friendly automation
+- 🐧 Compatible with most Linux distributions
+
+---
+
+## 📂 Project Structure
+
+```text
+ConfigSentinel/
+├── configsentinel.sh
+├── watchlist.txt
+├── logs/
+├── state/
+└── README.md
+```
+
+---
+
+## 🚀 Installation
+
+Clone the repository:
 
 ```bash
-# 1) Get the code
-mkdir -p ~/configsentinel/{logs,state}
-cd ~/configsentinel
+git clone https://github.com/Kachinonye/ConfigSentinel.git
+```
 
-# 2) Add paths you want to track
-nano watchlist.txt   # paste your target paths (see example below)
+Navigate to the project directory:
 
-# 3) Create and make the script executable
-nano configsentinel.sh
+```bash
+cd ConfigSentinel
+```
+
+Make the script executable:
+
+```bash
 chmod +x configsentinel.sh
+```
 
-# 4) Initialize baseline & run a scan
+---
+
+## ▶️ Usage
+
+### Initialize the baseline
+
+```bash
 sudo ./configsentinel.sh --init
-sudo ./configsentinel.sh
+```
 
+### Run a configuration scan
+
+```bash
+sudo ./configsentinel.sh
+```
+
+---
+
+## 📋 Monitored Configuration Files
+
+ConfigSentinel can monitor any Linux configuration files, including:
+
+- SSH configuration
+- sudoers
+- systemd unit files
+- cron jobs
+- APT repositories
+- Network configuration
+- Custom application configuration
+
+The monitored paths are defined in:
+
+```text
+watchlist.txt
+```
+
+---
+
+## 💼 Skills Demonstrated
+
+This project showcases practical experience with:
+
+- Linux System Administration
+- Bash Shell Scripting
+- Configuration Management
+- Security Monitoring
+- Integrity Verification
+- Automation
+- Audit Logging
+- Cron Scheduling
+- Technical Documentation
+
+---
+
+## 🎯 Use Cases
+
+ConfigSentinel is ideal for:
+
+- Linux System Administrators
+- DevOps Engineers
+- Cloud Engineers
+- Security Teams
+- Server Compliance Monitoring
+- Home Lab Environments
+
+---
+
+## 🔮 Planned Enhancements
+
+Future releases may include:
+
+- Email notifications
+- Slack and Discord alerts
+- HTML reports
+- JSON export
+- File hashing (SHA-256)
+- Configuration version history
+- Multi-server monitoring
+- Configurable alert rules
+
+---
+
+## 👨‍💻 Author
+
+**Kachinonye Nmezi**
+
+Linux Administrator | Bash Automation Specialist | AWS Cloud Learner
+
+GitHub: https://github.com/Kachinonye
+
+LinkedIn: https://www.linkedin.com/in/kachinonye-nmezi-74170723b/
+
+---
+
+## 📜 License
+
+Licensed under the MIT License.
